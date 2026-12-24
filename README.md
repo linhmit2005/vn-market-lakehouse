@@ -148,7 +148,6 @@ python -m src.serving.init_duckdb
 
 ## 6. Dashboard Power BI
 
-![alt text](image.png)
 
 ---
 
