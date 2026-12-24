@@ -1,0 +1,31 @@
+cd ~/vn-market-lakehouse
+cat << 'EOF' > .gitignore
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment & Secrets (Telegram token, credentials...)
+.env
+*.env
+
+# Lakehouse data & local DB
+data/
+*.duckdb
+*.duckdb.wal
+*.parquet
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Airflow logs & runtime
+logs/
+airflow.db
+airflow.cfg
+standalone_admin_password.txt
+
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/
+EOF
