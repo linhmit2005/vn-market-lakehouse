@@ -24,7 +24,7 @@ services:
       AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres/airflow
     command: >
       bash -c "airflow db migrate &&
-      airflow users create --username admin --password admin --firstname Linh --lastname DE --role Admin --email admin@example.com"
+      airflow users create --username <YOUR_USERNAME> --password <YOUR_PASSWORD> --firstname <YOUR_NAME> --lastname <YOUR_LATST_NAME> --role Admin --email admin@example.com"
 
   airflow-webserver:
     build: .
