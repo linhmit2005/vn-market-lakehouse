@@ -37,8 +37,8 @@ services:
       AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres/airflow
       AIRFLOW__CORE__LOAD_EXAMPLES: 'false'
       LAKEHOUSE_BASE_PATH: /opt/airflow/data
-      TELEGRAM_BOT_TOKEN: 9221326793:AAG8G6FmyVMAaJsu6s8KyDmPQd9lBP7_ApM
-      TELEGRAM_CHAT_ID: 8454710296
+      TELEGRAM_BOT_TOKEN: <YOUR_TOKEN>
+      TELEGRAM_CHAT_ID: <YOUR_CHAT_ID>
     ports:
       - "8080:8080"
     volumes:
@@ -58,8 +58,8 @@ services:
       AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres/airflow
       AIRFLOW__CORE__LOAD_EXAMPLES: 'false'
       LAKEHOUSE_BASE_PATH: /opt/airflow/data
-      TELEGRAM_BOT_TOKEN: 9221326793:AAG8G6FmyVMAaJsu6s8KyDmPQd9lBP7_ApM
-      TELEGRAM_CHAT_ID: 8454710296
+      TELEGRAM_BOT_TOKEN: <YOUR_TOKEN>
+      TELEGRAM_CHAT_ID: <YOUR_CHAT_ID>
     volumes:
       - ./dags:/opt/airflow/dags
       - ./src:/opt/airflow/src
