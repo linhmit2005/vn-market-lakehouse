@@ -147,7 +147,7 @@ python -m src.serving.init_duckdb
 ---
 
 ## 6. Dashboard Power BI
-
+<img width="1191" height="702" alt="image" src="https://github.com/user-attachments/assets/8737c09a-e631-44fe-a492-4a4d8d7aa5a1" />
 
 ---
 
