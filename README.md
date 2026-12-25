@@ -63,7 +63,7 @@ Hệ thống Data Lakehouse đầu-cuối (End-to-End) thu thập, xử lý, ki�
 * **Kiến trúc Medallion trên Delta Lake:** Tách bạch rõ ràng dữ liệu thô (Bronze), dữ liệu đã làm sạch (Silver), và mô hình phân tích Star Schema (Gold).
 * **Data Quality Gate & Quarantine Table:** Tự động phát hiện và cách ly các bản ghi sai định dạng/vi phạm quy tắc nghiệp vụ sang bảng Quarantine trước khi đi vào tầng phân tích, tránh làm bẩn dữ liệu Gold.
 * **SCD Type 2 trên `dim_asset`:** Sử dụng kỹ thuật `MERGE INTO` của Delta Lake kết hợp `row_hash` (SHA-256) và các cột `asset_key`, `effective_from`, `effective_to`, `is_current` để lưu vết lịch sử khi cổ phiếu thay đổi thuộc tính.
-* **Serving Layer độc lập với DuckDB:** Materialize 5 bảng Star Schema từ Delta Lake vào file `serving_lakehouse.duckdb` và tạo sẵn 3 Analytics Views (`vw_latest_portfolio_snapshot`, `vw_signal_distribution`, `vw_portfolio_summary`) giúp Power BI trên Windows đọc dữ liệu mượt mà qua ODBC mà không phụ thuộc đường dẫn Linux/WSL2.
+* **Serving Layer độc lập với DuckDB:** Materialize 5 bảng Star Schema từ Delta Lake vào file `serving_lakehouse.duckdb` và tạo sẵn 3 Analytics Views giúp Power BI trên Windows đọc dữ liệu mượt mà qua ODBC mà không phụ thuộc đường dẫn Linux/WSL2.
 * **Tự động cảnh báo qua Telegram:** Tích hợp callback trong Airflow DAG để gửi tin nhắn cảnh báo ngay lập tức kèm `dag_id`, `task_id`, `run_id`, mã lỗi và đường dẫn log khi task thất bại.
 
 ---
