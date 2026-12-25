@@ -87,12 +87,9 @@ vn-market-lakehouse/
 │   │   └── init_duckdb.py           # Tạo Analytics Views
 ├── sql/
 │   └── analytics_queries.sql        # Bộ truy vấn phân tích 
-├── dashboard/
-│   └── vn_market_lakehouse.pbix     # Power BI Dashboard (bổ sung sau)
 ├── .gitignore
 ├── Dockerfile
 ├── docker-compose.yml
-├── requirements.txt
 └── README.md
 
 ```
@@ -110,7 +107,7 @@ cd vn-market-lakehouse
 
 ### Bước 2: Cấu hình biến môi trường Telegram Alert (tùy chọn)
 
-Trong `docker-compose.yml`, thêm token và chat ID của bot Telegram vào mục `environment:` của dịch vụ Airflow (không commit token thật lên Git):
+Trong `docker-compose.yml`, thêm token và chat ID của bot Telegram vào mục `environment:` của dịch vụ Airflow:
 
 ```yaml
 environment:
